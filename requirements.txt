@@ -1,5 +1,5 @@
 PyQt5==5.15.4
 matplotlib==3.5.1
-requests==2.26.0
+requests==2.33.0
 pandas==2.2.3
 numpy==1.26.4
